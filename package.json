@@ -1,0 +1,14 @@
+
+{
+  "name": "sales-insight-ai",
+  "version": "1.0.0",
+  "dependencies": {
+    "@google/genai": "^1.40.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "lucide-react": "^0.300.0",
+    "recharts": "^3.0.0",
+    "clsx": "^2.1.0",
+    "tailwind-merge": "^2.2.0"
+  }
+}
